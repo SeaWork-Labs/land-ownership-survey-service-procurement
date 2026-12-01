@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "土地权属调查服务采购商机"
+display_name_en: "Land Ownership Survey Procurement Opportunities"
+short_description: "查询土地权属调查服务采购公告候选，保留采购阶段、原始来源和核验边界"
+description: "围绕土地权属调查服务检索和整理采购公告，不将土地交易或一般测绘自动当作调查服务商机，不推定权属结论、采购范围或投标资格。"
+default_prompt: "使用 $land-ownership-survey-service-procurement 查询土地权属调查服务采购商机，先按默认首页范围整理并保留原文来源。"
+examples_zh:
+  - "查近30天全国“土地权属调查”服务采购商机，先给我第一页。"
+  - "继续查看上一查询的下一页，保持日期、地域和关键词不变。"
+  - "整理我提供的土地权属调查采购公告，区分采购阶段、服务范围、金额口径和待核验事项。"
+examples_en:
+  - "Find nationwide land ownership survey service procurement notices from the last 30 days and show only the first page."
+  - "Show the next page of the previous search without changing its dates, region, or keywords."
+  - "Organize my land ownership survey procurement notices by stage, service scope, amount basis, and items requiring verification."
+interface:
+  display_name: "土地权属调查服务采购商机"
+  short_description: "查询土地权属调查服务采购公告候选，保留采购阶段、原始来源和核验边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $land-ownership-survey-service-procurement 查询土地权属调查服务采购商机，先按默认首页范围整理并保留原文来源。"
